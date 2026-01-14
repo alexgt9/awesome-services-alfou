@@ -36,7 +36,7 @@ _Próximamente..._
 
 <div align="center">
   
-### 📞 ¿Necesitas añadir un servicio?
+📞 ¿Necesitas añadir un servicio?
 ¡Contribuye a esta lista para ayudar a más personas!
 
 </div>
