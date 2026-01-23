@@ -57,6 +57,10 @@ _Próximamente..._
 - **Taxi (Kevin)** ☎️ 695959607
 - **Peluqueria canina (Nuria)** ☎️ 677821471
 - **Comida casera a domicilio (La Cantina de Estela)** ☎️ 602460713
+- **Leña**
+    - ☎️ 620919404 (Sensi)
+    - ☎️ 637962358 (Cristian)
+
 
 ---
 
